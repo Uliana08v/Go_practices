@@ -55,7 +55,7 @@ import "fmt"
 
 func main() {
 	const course = "Бэкенд-разработка на языке Go"
-	var name string = "Комаеда"
+	var name string = "Я"
 	var group string = "Учебная-02"
 	finished := 4
 	interest := true
@@ -72,7 +72,7 @@ func main() {
 
 ```text
 go run ./cmd/card
-Участник: Комаеда
+Участник: Я
 Группа: Учебная-02
 Курс: Бэкенд-разработка на языке Go
 Завершено работ: 4
