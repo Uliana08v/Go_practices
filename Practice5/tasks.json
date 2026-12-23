@@ -1,0 +1,29 @@
+{
+  "next_id": 12,
+  "tasks": [
+    {
+      "id": 8,
+      "title": "изучить ГО",
+      "status": "new",
+      "priority": 3
+    },
+    {
+      "id": 9,
+      "title": "отпраздновать др Юлечкиии",
+      "status": "new",
+      "priority": 1
+    },
+    {
+      "id": 10,
+      "title": "сдать сессию",
+      "status": "new",
+      "priority": 2
+    },
+    {
+      "id": 11,
+      "title": "покушать пиццу",
+      "status": "done",
+      "priority": 3
+    }
+  ]
+}
