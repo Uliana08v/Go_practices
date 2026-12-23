@@ -153,25 +153,24 @@ package main
 import "fmt"
 
 func main() {
-	var n1 int = 20
-	var n2 int = 25
-	var n3 int = 35
+	a := 1
+	b := 1
+	c := 2
+	var summ int = a + b + c
+	mid := float64(summ) / 3
 
-	var summa int = n1 + n2 + n3
-	fmt.Println("Сумма:", summa)
-	var fsumma float64 = float64(summa)
-	var nums float64 = 3.0
-	var avg float64 = fsumma / nums
-	fmt.Printf("Среднее арифметическое: %.2f\n", avg)
+	fmt.Printf("Сумма: %d\n", summ)
+	fmt.Printf("Среднее значение: %.2f", mid)
 }
+
 ```
 
 ### Запуск в терминале
 
 ```text
-go run ./cmd/average
-Сумма: 80
-Среднее арифметическое: 26.67
+go run ./cmd/average        
+Сумма: 4
+Среднее значение: 1.33
 ```
 
 # Практика 2
