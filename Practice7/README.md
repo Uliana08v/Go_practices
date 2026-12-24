@@ -155,43 +155,43 @@ $env:TASKS_DSN = 'host=127.0.0.1 port=55432 user=<DB_USER> password=<DB_PASSWORD
 **Просмотр всех проектов:**
 
 ```powershell
-go run ./Project_7/task-db projects
+go run ./Practice7/task-db projects
 ```
 
 **Просмотр всех задач:**
 
 ```powershell
-go run ./Project_7/task-db list
+go run ./Practice7/task-db list
 ```
 
 **Получение задачи по ID:**
 
 ```powershell
-go run ./Project_7/task-db get 1
+go run ./Practice7/task-db get 1
 ```
 
 **Просмотр задач определённого проекта с сортировкой по убыванию приоритета:**
 
 ```powershell
-go run ./Project_7/task-db by-project 1
+go run ./Practice7/task-db by-project 1
 ```
 
 **Создание новой задачи:**
 
 ```powershell
-go run ./Project_7/task-db create 1 "Написать документацию" 2
+go run ./Practice7/task-db create 1 "Написать документацию" 2
 ```
 
 **Изменение статуса задачи на выполненный:**
 
 ```powershell
-go run ./Project_7/task-db complete 1
+go run ./Practice7/task-db complete 1
 ```
 
 **Удаление задачи по ID:**
 
 ```powershell
-go run ./Project_7/task-db delete 1
+go run ./Practice7/task-db delete 1
 ```
 
 ## Пример работы всех команд
@@ -199,38 +199,38 @@ go run ./Project_7/task-db delete 1
 Ниже представлены результаты выполнения основных команд программы.
 
 ```powershell
-go run ./Project_7/task-db projects       
+go run ./Practice7/task-db projects       
 1 | Учебный бэкенд
 2 | Мобильный клиент
 3 | Аналитика
 
-go run ./Project_7/task-db list    
+go run ./Practice7/task-db list    
 1 | проект 1 (Учебный бэкенд) | Временная задача | статус=done | приоритет=1
 2 | проект 1 (Учебный бэкенд) | Написать API | статус=new | приоритет=3
 3 | проект 1 (Учебный бэкенд) | Изучить Go | статус=new | приоритет=2
 4 | проект 2 (Мобильный клиент) | Настроить Flutter | статус=done | приоритет=2
 6 | проект 1 (Учебный бэкенд) | Разобраться с GORM | статус=done | приоритет=2
 
-go run ./Project_7/task-db get 2
+go run ./Practice7/task-db get 2
 2 | проект 1 (Учебный бэкенд) | Написать API | статус=new | приоритет=3
 
-go run ./Project_7/task-db create 1 "Демонстрация для README" 2 
+go run ./Practice7/task-db create 1 "Демонстрация для README" 2 
 9 | проект 1 (Учебный бэкенд) | Демонстрация для README | статус=new | приоритет=2
 
-go run ./Project_7/task-db complete 9                          
+go run ./Practice7/task-db complete 9                          
 задача 9 завершена
 
-go run ./Project_7/task-db by-project 1
+go run ./Practice7/task-db by-project 1
 2 | проект 1 (Учебный бэкенд) | Написать API | статус=new | приоритет=3
 3 | проект 1 (Учебный бэкенд) | Изучить Go | статус=new | приоритет=2
 6 | проект 1 (Учебный бэкенд) | Разобраться с GORM | статус=done | приоритет=2
 9 | проект 1 (Учебный бэкенд) | Демонстрация для README | статус=done | приоритет=2
 1 | проект 1 (Учебный бэкенд) | Временная задача | статус=done | приоритет=1
 
-go run ./Project_7/task-db delete 9    
+go run ./Practice7/task-db delete 9    
 задача 9 удалена
 
-go run ./Project_7/task-db delete 9
+go run ./Practice7/task-db delete 9
 ошибка: Задача 9 не найдена: record not found
 exit status 1
 ```
@@ -240,7 +240,7 @@ exit status 1
 При попытке создать задачу с некорректным приоритетом программа выводит сообщение об ошибке.
 
 ```powershell
-go run ./Project_7/task-db create 1 "Тест ошибки" 999999
+go run ./Practice7/task-db create 1 "Тест ошибки" 999999
 ошибка: приоритет должен быть целым числом 1..3: strconv.ParseInt: parsing "999999": value out of range
 exit status 1
 ```
