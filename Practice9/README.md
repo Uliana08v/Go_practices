@@ -82,7 +82,7 @@ func createTask(store *Store) gin.HandlerFunc {
 Для запуска приложения используется команда:
 
 ```powershell
-go run ./Project_9/task-gin
+go run ./Practice9/task-gin
 ```
 
 После выполнения команды сервер становится доступен по адресу `http://127.0.0.1:8080`.
@@ -225,9 +225,9 @@ Content-Length: 30
 Для проверки работы приложения и выявления возможных ошибок используются следующие команды:
 
 ```powershell
-go test -v ./Project_9/task-gin
-go test -race ./Project_9/task-gin
-go vet ./Project_9/task-gin
+go test -v ./Practice9/task-gin
+go test -race ./Practice9/task-gin
+go vet ./Practice9/task-gin
 ```
 
 ### Вывод тестов
@@ -240,13 +240,13 @@ go vet ./Project_9/task-gin
  - using env:   export GIN_MODE=release
  - using code:  gin.SetMode(gin.ReleaseMode)
 
-[GIN-debug] GET    /health                   --> example.com/go-practice-01/Project_9/task-gin.baseRouter.func3 (2 handlers)
-[GIN-debug] GET    /api/v1/tasks             --> example.com/go-practice-01/Project_9/task-gin.listTasks.func1 (2 handlers)
-[GIN-debug] GET    /api/v1/tasks/:id         --> example.com/go-practice-01/Project_9/task-gin.getTask.func1 (2 handlers)
-[GIN-debug] POST   /api/v1/tasks             --> example.com/go-practice-01/Project_9/task-gin.createTask.func1 (2 handlers)
+[GIN-debug] GET    /health                   --> example.com/Go_practices/Practice9/task-gin.baseRouter.func3 (2 handlers)
+[GIN-debug] GET    /api/v1/tasks             --> example.com/Go_practices/Practice9/task-gin.listTasks.func1 (2 handlers)
+[GIN-debug] GET    /api/v1/tasks/:id         --> example.com/Go_practices/Practice9/task-gin.getTask.func1 (2 handlers)
+[GIN-debug] POST   /api/v1/tasks             --> example.com/Go_practices/Practice9/task-gin.createTask.func1 (2 handlers)
 --- PASS: TestAPI (0.02s)
 PASS
-ok      example.com/go-practice-01/Project_9/task-gin   3.082s
+ok      example.com/Go_practices/Practice9/task-gin   3.082s
 ```
 
 Тест завершился успешно. Были проверены основные маршруты и обработка запросов с помощью Gin.
