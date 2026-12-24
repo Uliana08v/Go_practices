@@ -89,7 +89,7 @@ func NewHandler(store *Store) http.Handler {
 Для запуска HTTP-сервера используется команда:
 
 ```powershell
-go run ./Project_8/cmd/task-http
+go run ./Practice8/cmd/task-http
 ```
 
 После запуска сервер становится доступен по адресу `http://localhost:8080`. Для ограничения времени ожидания заголовков запросов установлено значение `ReadHeaderTimeout: 5s`.
@@ -129,8 +129,8 @@ curl.exe -i http://localhost:8080/tasks
 Для проверки корректности работы программы выполняются следующие команды:
 
 ```powershell
-go test -v ./Project_8/internal/httpdemo
-go vet ./Project_8/...
+go test -v ./Practice8/internal/httpdemo
+go vet ./Practice8/...
 ```
 
 ### Вывод тестов
@@ -138,7 +138,7 @@ go vet ./Project_8/...
 В результате запуска тестов были получены следующие результаты:
 
 ```powershell
-go test -v ./Project_8/internal/httpdemo
+go test -v ./Practice8/internal/httpdemo
 === RUN   TestHealth
 --- PASS: TestHealth (0.00s)
 === RUN   TestCreateAndList
@@ -166,7 +166,7 @@ go test -v ./Project_8/internal/httpdemo
 === RUN   TestConcurrentStore
 --- PASS: TestConcurrentStore (0.00s)
 PASS
-ok      example.com/go-practice-01/Project_8/internal/httpdemo  0.976s
+ok      example.com/Go_practices/Practice8/internal/httpdemo  0.976s
 ```
 
 Все тесты завершились успешно. Проверена работа основных маршрутов, создание задач, обработка ошибок, маршрутизация и одновременная работа с хранилищем.
